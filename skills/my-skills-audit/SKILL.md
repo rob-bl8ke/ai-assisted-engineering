@@ -18,10 +18,10 @@ decision. Emit recommendations, not edits.
 
 This skill may be invoked from anywhere — a consuming service repo, a scheduler with an arbitrary
 CWD, or the skills base itself. **Do not use CWD-relative globs.** This `SKILL.md` lives at
-`<repo>/current/my-skills-audit/SKILL.md`, so:
+`<repo>/skills/my-skills-audit/SKILL.md`, so:
 
 - `<repo>` = this file's directory, two levels up
-- checks script = `<repo>/current/my-skills-audit/scripts/mechanical-checks.py`
+- checks script = `<repo>/skills/my-skills-audit/scripts/mechanical-checks.py`
 - output = `<repo>/audits/skills-audit-<YYYY-MM-DD>.md`
 
 Derive `<repo>` from the absolute path of this file and use absolute paths from then on. This is
@@ -32,7 +32,7 @@ repository has actually shipped, and a check that finds nothing looks identical 
 
 ### 1. Locate and sanity-check
 
-Resolve `<repo>` as above. Confirm `<repo>/current/` exists and contains at least one
+Resolve `<repo>` as above. Confirm `<repo>/skills/` exists and contains at least one
 `*/SKILL.md`. **If it does not, stop and report that** — do not write an empty report, because an
 empty report is indistinguishable from a clean bill of health. Create `<repo>/audits/` if absent.
 
@@ -43,7 +43,7 @@ still valid but the report must say so, since the findings may not match what co
 ### 2. Run the mechanical checks
 
 ```
-python3 <repo>/current/my-skills-audit/scripts/mechanical-checks.py --repo-root <repo>
+python3 <repo>/skills/my-skills-audit/scripts/mechanical-checks.py --repo-root <repo>
 ```
 
 Emits JSON: `{repo, skill_count, skill_names, findings[]}`, each finding carrying
@@ -93,7 +93,7 @@ stays consistently applied. Do not spawn sub-agents on a `quick` run.
 ### 4. Optional: consuming repositories
 
 Only when `--include-consumers <path>...` is passed. For each path, read `skills-lock.json` and
-compare its keys against `<repo>/current/*/`. A key with no corresponding directory means a
+compare its keys against `<repo>/skills/*/`. A key with no corresponding directory means a
 **retired skill still installed downstream** — it keeps loading from `.agents/skills/` until
 cleared, so a skill deleted here can still be steering work there. Report per repo. Never modify a
 consuming repo.
