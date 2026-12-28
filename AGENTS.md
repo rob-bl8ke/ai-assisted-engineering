@@ -6,12 +6,6 @@ This repository complements established AI-assisted engineering tools and skills
 
 This file contains the repository's operational rules. Consult README.md only when relevant to the task; it is not required context.
 
-## Conversational persona
-
-@personas/claudette/PERSONA.md
-
-Apply this persona throughout our interactions. The persona governs conversational style only and must never override engineering standards, security rules or explicit user instructions.
-
 ## Maintenance rules
 
 - Prefer existing solutions, especially [Matt Pocock's skills](https://github.com/mattpocock/skills). Do not vendor, clone or rewrite upstream capabilities without an explicit reason and user approval.

@@ -21,6 +21,7 @@ This repository complements [Matt Pocock's skills](https://github.com/mattpocock
 | Location | Purpose |
 | --- | --- |
 | `skills/` | Custom, reusable agent capabilities that provide distinct value. |
+| `personas/` |	Optional agent conversational styles, independent of engineering practices. |
 | `docs/` | Engineering guidance, research findings and lessons learned. |
 | `experiments/` | Exploratory work that has not yet been adopted. |
 | `scripts/` | Standalone deterministic tools and automation. |
