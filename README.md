@@ -4,7 +4,7 @@ A personal collection of skills, tools, experiments and practical guidance for A
 
 The objective is to improve engineering quality and productivity without introducing unnecessary complexity, context overhead or maintenance.
 
-This repository complements [Matt Pocock's skills](https://github.com/mattpocock/skills). It is not intended to replicate his engineering framework or teach agents everything they already know.
+This repository complements [Matt Pocock's skills](https://github.com/mattpocock/skills). It is not intended to replicate his engineering framework or teach agents everything they already know. To see how to use Pocock's skills, [navigate here](.\docs\pocock-skills-workflow.md).
 
 ## Philosophy
 
